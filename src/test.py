@@ -15,3 +15,4 @@ class DiverseFunctions():
     def reverse_string(s: str) -> str:
         """Return a reversed copy of the input string."""
         return s[::-1]
+    
